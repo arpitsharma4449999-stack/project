@@ -1,0 +1,9 @@
+StudentID,Name,Age,Gender,StudyHours,Attendance,SleepHours,ScreenTime,Math,Science,English
+1,Amit,18,M,2,75,6,5,60,58,62
+2,Riya,17,F,4,85,7,3,78,80,75
+3,Rahul,18,M,1,60,5,6,45,50,48
+4,Priya,17,F,5,90,8,2,88,85,90
+5,Ankit,19,M,3,70,6,4,65,68,60
+6,Neha,18,F,2,65,5,6,55,52,58
+7,Arjun,19,M,4,88,7,3,80,78,82
+8,Kajal,17,F,1,55,5,7,40,42,45

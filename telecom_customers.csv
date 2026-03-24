@@ -1,0 +1,9 @@
+CustomerID,Age,Gender,TenureMonths,MonthlyCharges,TotalCharges,ContractType,InternetService,TechSupport,PaymentMethod,Complaints,Churn
+C001,25,M,3,450,1350,Monthly,Fiber,No,UPI,2,Yes
+C002,45,F,24,650,15600,Yearly,Fiber,Yes,CreditCard,0,No
+C003,30,M,6,500,3000,Monthly,DSL,No,UPI,1,Yes
+C004,50,F,36,700,25200,Yearly,Fiber,Yes,DebitCard,0,No
+C005,22,M,2,400,800,Monthly,MobileData,No,Cash,3,Yes
+C006,38,F,18,550,9900,Monthly,DSL,Yes,UPI,1,No
+C007,29,M,5,480,2400,Monthly,Fiber,No,UPI,2,Yes
+C008,41,F,30,680,20400,Yearly,Fiber,Yes,CreditCard,0,No
